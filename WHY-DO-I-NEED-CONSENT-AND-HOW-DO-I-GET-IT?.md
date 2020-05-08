@@ -14,6 +14,6 @@ From here you can keep adding more consent options or save your current settings
 ## Next Steps
 Now that you’ve registered your consent options, you need to make them actually work the way they should.
 
-You can find out how to save user consent on registration here: Save user consent using a custom registration form
+You can find out how to save user consent on registration here: [Save user consent using a custom registration form](https://github.com/trewknowledge/GDPR/wiki/Save-user-consent-using-a-custom-registration-form)
 
-You can read more on how to check if a user has given certain consent or if a cookie is allowed here: Enabling or disabling functionality based on Consent and Cookies
+You can read more on how to check if a user has given certain consent or if a cookie is allowed here: [Enabling or disabling functionality based on Consent and Cookies](https://github.com/trewknowledge/GDPR/wiki/Enabling-or-disabling-functionality-based-on-Consent-and-Cookies)
