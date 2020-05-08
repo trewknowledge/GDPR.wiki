@@ -12,7 +12,7 @@ When you save the user to the database using your custom logic, you can call
 
 **Important:** This function must be called after the user has been saved to the database and assigned a user ID to it.
 
-You can read more about these and other functions here: Functions & Shortcodes
+You can read more about these and other functions here: [Functions & Shortcodes](https://github.com/trewknowledge/GDPR/wiki/Functions-&-Shortcodes)
 
 ## Code Sample
 
