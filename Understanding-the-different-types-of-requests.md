@@ -8,6 +8,6 @@ Users must be able to access a number of tools to fulfill their privacy needs. S
 
 To learn more about how to do each of these tasks, read these articles:
 
-* Deleting and/or Anonymizing user data
-* Data rectification and complaints
-* How you or your user can access their data
+* [Deleting and or Anonymizing user data](https://github.com/trewknowledge/GDPR/wiki/Deleting-and-or-Anonymizing-user-data)
+* [Data rectification and complaints](https://github.com/trewknowledge/GDPR/wiki/Data-rectification-and-complaints)
+* [How you or your user can access their data](https://github.com/trewknowledge/GDPR/wiki/How-you-or-your-user-can-access-their-data)
