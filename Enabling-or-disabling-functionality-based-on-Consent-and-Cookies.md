@@ -33,4 +33,4 @@ if ( ! is_allowed_cookie( '_ga' ) ) {
 }
 ```
 
-You can read more about these functions at Functions & Shortcodes
+You can read more about these functions at [Functions & Shortcodes](https://github.com/trewknowledge/GDPR/wiki/Functions-&-Shortcodes)
